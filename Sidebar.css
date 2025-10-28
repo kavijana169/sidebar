@@ -1,0 +1,76 @@
+.sidebar{
+    background-color: black;
+    width: 200px;
+    height: 100vh;
+    display: flex;
+    position: fixed;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.m{
+    font-size: 20px;
+    margin-bottom:2px;
+}
+.menu{
+    color: white;
+}
+.menus{
+    margin-top: 10px;
+    line-height: 50px;
+}
+.me{
+    margin-left: 10px;
+  padding-top: 25px;
+  font-size: 25px;
+}
+.h{
+    padding-top: 30px;
+}
+.ho{
+    font-size: 30px;
+}
+.hi{
+    margin-bottom: 9px;
+}
+.homeimg{
+    width: 900px;
+    margin-right: 400px;
+}
+.img{
+    width:500px;
+    margin-top: 50px;
+}
+.productimg{
+    margin-left: 230px;
+    width: 900px;
+}
+.pr{
+    margin-left: 230px;
+font-size: 35px;
+margin-bottom: 9px;
+}
+.ca{
+    margin-top: 30px;
+    font-size: 30px;
+}
+.pa{
+    margin-bottom: 9px;
+    font-size: 35px;
+}
+.card{
+    margin-left: 240px;
+    margin-top: 20px;
+}
+.add{
+    margin-left: 230px;
+    margin-top: 30px;
+}
+a:hover {
+    color: rgb(49, 214, 220);
+
+}
